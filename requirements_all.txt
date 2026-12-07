@@ -1441,6 +1441,9 @@ incomfort-client==0.7.1
 # homeassistant.components.indevolt
 indevolt-api==1.8.8
 
+# homeassistant.components.indevolt_modbus
+indevolt-modbus==0.1.0
+
 # homeassistant.components.influxdb
 influxdb-client==1.50.0
 

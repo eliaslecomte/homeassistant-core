@@ -396,6 +396,7 @@ FLOWS = {
         "improv_ble",
         "incomfort",
         "indevolt",
+        "indevolt_modbus",
         "indi_allsky",
         "inels",
         "influxdb",

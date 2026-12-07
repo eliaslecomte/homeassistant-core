@@ -1,0 +1,1458 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "This endpoint is already configured.",
+      "reconfigure_successful": "Connection details updated."
+    },
+    "error": {
+      "cannot_connect": "Cannot connect to the device. Check the address and that Modbus server mode is enabled.",
+      "invalid_device": "The device did not return a valid Indevolt protocol version."
+    },
+    "flow_title": "Indevolt Modbus ({host})",
+    "step": {
+      "discovery_confirm": {
+        "data": {
+          "host": "Host",
+          "port": "Port",
+          "unit_id": "Unit ID"
+        },
+        "data_description": {
+          "host": "IP address or hostname of the device with Modbus server enabled.",
+          "port": "TCP port of the Modbus server.",
+          "unit_id": "Modbus unit ID of the device."
+        },
+        "description": "An Indevolt HTTP service was found. Confirm that this is your device and enable Modbus server mode in the Indevolt app. Check the address, Modbus port and unit ID below; Modbus connectivity will be checked when you submit.",
+        "title": "Set up discovered device"
+      },
+      "reconfigure": {
+        "data": {
+          "host": "Host",
+          "port": "Port",
+          "unit_id": "Unit ID"
+        },
+        "data_description": {
+          "host": "IP address or hostname of the device with Modbus server enabled.",
+          "port": "TCP port of the Modbus server.",
+          "unit_id": "Modbus unit ID of the device."
+        },
+        "description": "Update the connection details for this device.",
+        "title": "Reconfigure Indevolt"
+      },
+      "user": {
+        "data": {
+          "host": "Host",
+          "port": "Port",
+          "unit_id": "Unit ID"
+        },
+        "data_description": {
+          "host": "IP address or hostname of the device with Modbus server enabled.",
+          "port": "TCP port of the Modbus server.",
+          "unit_id": "Modbus unit ID of the device."
+        },
+        "description": "Enable Modbus server mode in the Indevolt app. Enter the device address.",
+        "title": "Connect to Indevolt"
+      }
+    }
+  },
+  "entity": {
+    "number": {
+      "ac_max_discharge_power_1147": {
+        "name": "Max AC output power"
+      },
+      "accharge_speed_1138": {
+        "name": "Inverter input limit"
+      },
+      "back_up_soc_1142": {
+        "name": "Discharge limit"
+      },
+      "feed_back_power_1146": {
+        "name": "Feed-in power limit"
+      },
+      "force_full_charge_interval_7268": {
+        "name": "Forced full charge interval"
+      },
+      "forced_ac_charge_power_7270": {
+        "name": "Forced AC charge power"
+      },
+      "off_gird_back_up_soc_1154": {
+        "name": "Off-grid backup SOC"
+      },
+      "realtime_control_end_soc_1152": {
+        "name": "Real-time target SOC"
+      },
+      "realtime_control_power_1151": {
+        "name": "Real-time control power"
+      }
+    },
+    "select": {
+      "led_light_strip_enable_7265": {
+        "name": "LED indicator",
+        "state": {
+          "0": "Off",
+          "1": "On",
+          "2": "Half brightness"
+        }
+      },
+      "realtime_control_order_1150": {
+        "name": "Real-time command",
+        "state": {
+          "0": "Default",
+          "1": "Charge",
+          "2": "Discharge"
+        }
+      },
+      "system_mode_1144": {
+        "name": "Energy mode",
+        "state": {
+          "1": "Self-consumption",
+          "4": "Real-time control",
+          "6": "Charge/discharge schedule"
+        }
+      }
+    },
+    "sensor": {
+      "a_6108": {
+        "name": "Main current"
+      },
+      "a_6220": {
+        "name": "Battery pack 1 current"
+      },
+      "a_6332": {
+        "name": "Battery pack 2 current"
+      },
+      "a_6444": {
+        "name": "Battery pack 3 current"
+      },
+      "a_6556": {
+        "name": "Battery pack 4 current"
+      },
+      "a_6831": {
+        "name": "Battery pack 5 current"
+      },
+      "ac_out_discharge_energy_196": {
+        "name": "AC OUT discharge energy"
+      },
+      "ac_wh_input_170": {
+        "name": "AC_WH_input"
+      },
+      "acout_w_1284": {
+        "name": "ACOutW"
+      },
+      "act_in_wh_7510": {
+        "name": "ActInWh"
+      },
+      "aph_a_103": {
+        "name": "Inverter AC current"
+      },
+      "b_charge_energy_1269": {
+        "name": "Battery total charging energy"
+      },
+      "b_dis_charge_energy_1271": {
+        "name": "Battery total discharging energy"
+      },
+      "battery_power_6564": {
+        "name": "Battery power"
+      },
+      "battery_state_6563": {
+        "name": "Battery charge/discharge state",
+        "state": {
+          "0": "Standby",
+          "1": "Charging",
+          "2": "Discharging"
+        }
+      },
+      "bms_master_version_71": {
+        "name": "Main BMS version"
+      },
+      "bms_slave5_version_10001": {
+        "name": "BMS_slave5_Version"
+      },
+      "bms_slaver1_version_93": {
+        "name": "BMS_slaver1_Version"
+      },
+      "bms_slaver2_version_95": {
+        "name": "BMS_slaver2_Version"
+      },
+      "bms_slaver3_version_97": {
+        "name": "BMS_slaver3_Version"
+      },
+      "bms_slaver4_version_99": {
+        "name": "BMS_slaver4_Version"
+      },
+      "bypass_mode_7554": {
+        "name": "Bypass  mode"
+      },
+      "bypass_power_7553": {
+        "name": "Bypass power"
+      },
+      "cell_tmp_min_6018": {
+        "name": "Main battery minimum cell temperature"
+      },
+      "cell_tmp_min_6130": {
+        "name": "Battery pack 1 minimum cell temperature"
+      },
+      "cell_tmp_min_6242": {
+        "name": "Battery pack 2 minimum cell temperature"
+      },
+      "cell_tmp_min_6354": {
+        "name": "Battery pack 3 minimum cell temperature"
+      },
+      "cell_tmp_min_6466": {
+        "name": "Battery pack 4 minimum cell temperature"
+      },
+      "cell_tmp_min_6741": {
+        "name": "Battery pack 5 minimum cell temperature"
+      },
+      "charge_left_time_1282": {
+        "name": "Remaining charging time"
+      },
+      "cms_module_reset_req_7560": {
+        "name": "CMS module reset req"
+      },
+      "day_ac_out_discharge_energy_198": {
+        "name": "Day - AC OUT discharge energy"
+      },
+      "day_b_charge_energy_7519": {
+        "name": "Battery daily charging energy"
+      },
+      "day_b_dis_charge_energy_7521": {
+        "name": "Battery daily discharging energy"
+      },
+      "day_microinverter_generation_energy_7547": {
+        "name": "Day Microinverter generation energy"
+      },
+      "day_off_grid_output_energy_7551": {
+        "name": "Day  Off_Grid output energy"
+      },
+      "day_on_grid_output_energy_7549": {
+        "name": "Day  On_Grid output energy"
+      },
+      "dc_dc_state_6588": {
+        "name": "DC/DC state",
+        "state": {
+          "0": "STANDBY",
+          "1": "CHARGE",
+          "2": "DISCHARGE",
+          "3": "PROTECTION"
+        }
+      },
+      "dc_dc_state_6620": {
+        "name": "DC/DC state",
+        "state": {
+          "0": "STANDBY",
+          "1": "CHARGE",
+          "2": "DISCHARGE",
+          "3": "PROTECTION"
+        }
+      },
+      "dc_dc_state_6652": {
+        "name": "DC/DC state",
+        "state": {
+          "0": "STANDBY",
+          "1": "CHARGE",
+          "2": "DISCHARGE",
+          "3": "PROTECTION"
+        }
+      },
+      "dc_dc_state_6684": {
+        "name": "DC/DC state",
+        "state": {
+          "0": "STANDBY",
+          "1": "CHARGE",
+          "2": "DISCHARGE",
+          "3": "PROTECTION"
+        }
+      },
+      "dc_dc_state_6716": {
+        "name": "DC/DC state",
+        "state": {
+          "0": "STANDBY",
+          "1": "CHARGE",
+          "2": "DISCHARGE",
+          "3": "PROTECTION"
+        }
+      },
+      "dc_dc_state_6860": {
+        "name": "DC/DC state",
+        "state": {
+          "0": "STANDBY",
+          "1": "CHARGE",
+          "2": "DISCHARGE"
+        }
+      },
+      "dca_2219": {
+        "name": "DC input current 1"
+      },
+      "dca_2239": {
+        "name": "DC input current 2"
+      },
+      "dca_2260": {
+        "name": "DC input current 3"
+      },
+      "dca_2280": {
+        "name": "DC input current 4"
+      },
+      "dcdc_slave5_version_10000": {
+        "name": "DCDC_slave5_Version"
+      },
+      "dcdc_slaver1_version_92": {
+        "name": "DCDC_slaver1_Version"
+      },
+      "dcdc_slaver2_version_94": {
+        "name": "DCDC_slaver2_Version"
+      },
+      "dcdc_slaver3_version_96": {
+        "name": "DCDC_slaver3_Version"
+      },
+      "dcdc_slaver4_version_98": {
+        "name": "DCDC_slaver4_Version"
+      },
+      "dcevt_2228": {
+        "name": "DCEvt"
+      },
+      "dcevt_2248": {
+        "name": "DCEvt"
+      },
+      "dcevt_2269": {
+        "name": "DCEvt"
+      },
+      "dcevt_2289": {
+        "name": "DCEvt"
+      },
+      "dcst_2247": {
+        "name": "DCSt",
+        "state": {
+          "1003": "OFF",
+          "1004": "SLEEPING",
+          "1005": "STARTING",
+          "1006": "MPPT",
+          "1007": "THROTTLED",
+          "1008": "SHUTTING_DOWN",
+          "1009": "FAULT",
+          "1010": "STANDBY",
+          "1011": "TEST"
+        }
+      },
+      "dcst_2268": {
+        "name": "DCSt",
+        "state": {
+          "1003": "OFF",
+          "1004": "SLEEPING",
+          "1005": "STARTING",
+          "1006": "MPPT",
+          "1007": "THROTTLED",
+          "1008": "SHUTTING_DOWN",
+          "1009": "FAULT",
+          "1010": "STANDBY",
+          "1011": "TEST"
+        }
+      },
+      "dcst_2288": {
+        "name": "DCSt",
+        "state": {
+          "1003": "OFF",
+          "1004": "SLEEPING",
+          "1005": "STARTING",
+          "1006": "MPPT",
+          "1007": "THROTTLED",
+          "1008": "SHUTTING_DOWN",
+          "1009": "FAULT",
+          "1010": "STANDBY",
+          "1011": "TEST"
+        }
+      },
+      "dcv_2220": {
+        "name": "DC input voltage 1"
+      },
+      "dcv_2240": {
+        "name": "DC input voltage 2"
+      },
+      "dcv_2261": {
+        "name": "DC input voltage 3"
+      },
+      "dcv_2281": {
+        "name": "DC input voltage 4"
+      },
+      "dcw_2221": {
+        "name": "DC input power 1"
+      },
+      "dcw_2241": {
+        "name": "DC input power 2"
+      },
+      "dcw_2262": {
+        "name": "DC input power 3"
+      },
+      "dcw_2282": {
+        "name": "DC input power 4"
+      },
+      "deep_sleep_start_time_hour_min_1155": {
+        "name": "Deep Sleep start Time hour-min"
+      },
+      "deep_sleep_stop_time_hour_min_1156": {
+        "name": "Deep Sleep stop Time hour-min"
+      },
+      "discharge_left_time_1283": {
+        "name": "Remaining discharging time"
+      },
+      "electric_heating_power_6595": {
+        "name": "electric heating power"
+      },
+      "electric_heating_power_6627": {
+        "name": "electric heating power"
+      },
+      "electric_heating_power_6659": {
+        "name": "electric heating power"
+      },
+      "electric_heating_power_6691": {
+        "name": "electric heating power"
+      },
+      "electric_heating_power_6723": {
+        "name": "electric heating power"
+      },
+      "electric_heating_power_6867": {
+        "name": "electric heating power"
+      },
+      "electric_heating_state_6593": {
+        "name": "Main electric heating state",
+        "state": {
+          "0": "OFF",
+          "1": "ON"
+        }
+      },
+      "electric_heating_state_6625": {
+        "name": "Battery pack 1 electric heating state",
+        "state": {
+          "0": "OFF",
+          "1": "ON"
+        }
+      },
+      "electric_heating_state_6657": {
+        "name": "Battery pack 2 electric heating state",
+        "state": {
+          "0": "OFF",
+          "1": "ON"
+        }
+      },
+      "electric_heating_state_6689": {
+        "name": "Battery pack 3 electric heating state"
+      },
+      "electric_heating_state_6721": {
+        "name": "Battery pack 4 electric heating state",
+        "state": {
+          "0": "OFF",
+          "1": "ON"
+        }
+      },
+      "electric_heating_state_6865": {
+        "name": "Battery pack 5 electric heating state",
+        "state": {
+          "0": "OFF",
+          "1": "ON"
+        }
+      },
+      "electric_heating_temperature_6594": {
+        "name": "electric heating temperature"
+      },
+      "electric_heating_temperature_6626": {
+        "name": "electric heating temperature"
+      },
+      "electric_heating_temperature_6658": {
+        "name": "electric heating temperature"
+      },
+      "electric_heating_temperature_6690": {
+        "name": "electric heating temperature"
+      },
+      "electric_heating_temperature_6722": {
+        "name": "electric heating temperature"
+      },
+      "electric_heating_temperature_6866": {
+        "name": "electric heating temperature"
+      },
+      "ems_version_70": {
+        "name": "EMS version"
+      },
+      "evt1_140": {
+        "name": "Evt1"
+      },
+      "force_full_charge_start_time_7269": {
+        "name": "Force Full Charge Start Time"
+      },
+      "full_charge_calibration_7271": {
+        "name": "Full charge calibration",
+        "state": {
+          "0": "Disable Immediate Full Charge Calibration",
+          "1": "Immediate Full Charge Calibration"
+        }
+      },
+      "grid_standard_code_7240": {
+        "name": "Grid standard code",
+        "state": {
+          "0": "VDE4105_Germany",
+          "1": "G98_England",
+          "2": "EN50549-10_Netherlands",
+          "3": "CEI 0-21_Italy",
+          "19": "C10/26_Belgium",
+          "20": "France",
+          "33": "Austria",
+          "34": "Switzerland",
+          "69": "NTS2.1_Spain"
+        }
+      },
+      "grid_voltage_7591": {
+        "name": "Grid voltage"
+      },
+      "grid_voltage_7592": {
+        "name": "Grid frequency"
+      },
+      "home_use_w_154": {
+        "name": "Home load power"
+      },
+      "hz_116": {
+        "name": "Inverter AC frequency"
+      },
+      "inv_input_power_174": {
+        "name": "Inverter AC power"
+      },
+      "inverter_version_72": {
+        "name": "Inverter version"
+      },
+      "load_point_10_7089": {
+        "name": "Load point 10"
+      },
+      "load_point_11_7090": {
+        "name": "Load point 11"
+      },
+      "load_point_12_7091": {
+        "name": "Load point 12"
+      },
+      "load_point_13_7092": {
+        "name": "Load point 13"
+      },
+      "load_point_14_7093": {
+        "name": "Load point 14"
+      },
+      "load_point_15_7094": {
+        "name": "Load point 15"
+      },
+      "load_point_16_7095": {
+        "name": "Load point 16"
+      },
+      "load_point_17_7096": {
+        "name": "Load point 17"
+      },
+      "load_point_18_7097": {
+        "name": "Load point 18"
+      },
+      "load_point_19_7098": {
+        "name": "Load point 19"
+      },
+      "load_point_1_7080": {
+        "name": "Load point 1"
+      },
+      "load_point_20_7099": {
+        "name": "Load point 20"
+      },
+      "load_point_21_7100": {
+        "name": "Load point 21"
+      },
+      "load_point_22_7101": {
+        "name": "Load point 22"
+      },
+      "load_point_23_7102": {
+        "name": "Load point 23"
+      },
+      "load_point_24_7103": {
+        "name": "Load point 24"
+      },
+      "load_point_25_7104": {
+        "name": "Load point 25"
+      },
+      "load_point_26_7105": {
+        "name": "Load point 26"
+      },
+      "load_point_27_7106": {
+        "name": "Load point 27"
+      },
+      "load_point_28_7107": {
+        "name": "Load point 28"
+      },
+      "load_point_29_7108": {
+        "name": "Load point 29"
+      },
+      "load_point_2_7081": {
+        "name": "Load point 2"
+      },
+      "load_point_30_7109": {
+        "name": "Load point 30"
+      },
+      "load_point_31_7110": {
+        "name": "Load point 31"
+      },
+      "load_point_32_7111": {
+        "name": "Load point 32"
+      },
+      "load_point_33_7112": {
+        "name": "Load point 33"
+      },
+      "load_point_34_7113": {
+        "name": "Load point 34"
+      },
+      "load_point_35_7114": {
+        "name": "Load point 35"
+      },
+      "load_point_36_7115": {
+        "name": "Load point 36"
+      },
+      "load_point_37_7116": {
+        "name": "Load point 37"
+      },
+      "load_point_38_7117": {
+        "name": "Load point 38"
+      },
+      "load_point_39_7118": {
+        "name": "Load point 39"
+      },
+      "load_point_3_7082": {
+        "name": "Load point 3"
+      },
+      "load_point_40_7119": {
+        "name": "Load point 40"
+      },
+      "load_point_41_7120": {
+        "name": "Load point 41"
+      },
+      "load_point_42_7121": {
+        "name": "Load point 42"
+      },
+      "load_point_43_7122": {
+        "name": "Load point 43"
+      },
+      "load_point_44_7123": {
+        "name": "Load point 44"
+      },
+      "load_point_45_7124": {
+        "name": "Load point 45"
+      },
+      "load_point_46_7125": {
+        "name": "Load point 46"
+      },
+      "load_point_47_7126": {
+        "name": "Load point 47"
+      },
+      "load_point_48_7127": {
+        "name": "Load point 48"
+      },
+      "load_point_4_7083": {
+        "name": "Load point 4"
+      },
+      "load_point_5_7084": {
+        "name": "Load point 5"
+      },
+      "load_point_6_7085": {
+        "name": "Load point 6"
+      },
+      "load_point_7_7086": {
+        "name": "Load point 7"
+      },
+      "load_point_8_7087": {
+        "name": "Load point 8"
+      },
+      "load_point_9_7088": {
+        "name": "Load point 9"
+      },
+      "master_pack_soc_7593": {
+        "name": "Main SOC"
+      },
+      "maximum_active_power_83": {
+        "name": "Maximum active power"
+      },
+      "maximum_charge_power_90": {
+        "name": "Maximum charge power"
+      },
+      "maximum_discharge_power_91": {
+        "name": "Maximum discharge power"
+      },
+      "maximum_mppt_channels_78": {
+        "name": "Maximum MPPT channels"
+      },
+      "maximum_number_of_strings_80": {
+        "name": "Maximum number of strings"
+      },
+      "meter_pu_1247": {
+        "name": "Meter phase U power"
+      },
+      "meter_state_1246": {
+        "name": "Meter connection state",
+        "state": {
+          "0": "Disconnected",
+          "1": "Connected"
+        }
+      },
+      "microinverter_generation_energy_7545": {
+        "name": "Microinverter generation energy"
+      },
+      "modbus_version_7534": {
+        "name": "Modbus version"
+      },
+      "mppt_rated_power_7540": {
+        "name": "MPPT rated power"
+      },
+      "mppt_version_73": {
+        "name": "MPPT version"
+      },
+      "ncyc_6008": {
+        "name": "Main cycles"
+      },
+      "ncyc_6120": {
+        "name": "Battery pack 1 cycles"
+      },
+      "ncyc_6232": {
+        "name": "Battery pack 2 cycles"
+      },
+      "ncyc_6344": {
+        "name": "Battery pack 3 cycles"
+      },
+      "ncyc_6456": {
+        "name": "Battery pack 4 cycles"
+      },
+      "ncyc_6731": {
+        "name": "Battery pack 5 cycles"
+      },
+      "no_fully_charge_time_7600": {
+        "name": "no fully charge time"
+      },
+      "off_grid_rated_frequency_7538": {
+        "name": "Off Grid rated frequency"
+      },
+      "off_grid_rated_power_7539": {
+        "name": "Off Grid rated power"
+      },
+      "off_grid_rated_voltage_7537": {
+        "name": "Off Grid rated voltage"
+      },
+      "on_grid_rated_power_7541": {
+        "name": "On Grid rated power"
+      },
+      "pf_122": {
+        "name": "Inverter AC output power factor"
+      },
+      "ph_vph_a_110": {
+        "name": "Inverter AC voltage"
+      },
+      "platform_connection_state_7075": {
+        "name": "Platform connection state",
+        "state": {
+          "0": "SUCESS",
+          "1": "FAIL"
+        }
+      },
+      "pv_total_power_2250": {
+        "name": "DC output power"
+      },
+      "pvt_wh_7512": {
+        "name": "Cumulative production"
+      },
+      "rated_capacity_wh_89": {
+        "name": "Rated capacity"
+      },
+      "rated_output_power_81": {
+        "name": "Rated output power"
+      },
+      "slave_pack1_soc_7594": {
+        "name": "Battery pack 1 SOC"
+      },
+      "slave_pack2_soc_7595": {
+        "name": "Battery pack 2 SOC"
+      },
+      "slave_pack3_soc_7596": {
+        "name": "Battery pack 3 SOC"
+      },
+      "slave_pack4_soc_7597": {
+        "name": "Battery pack 4 SOC"
+      },
+      "slave_pack5_soc_7598": {
+        "name": "Battery pack 5 SOC"
+      },
+      "smart_socket_p_7239": {
+        "name": "SmartSocketP"
+      },
+      "smart_socket_state_7238": {
+        "name": "SmartSocketState",
+        "state": {
+          "0": "disconnect",
+          "1": "connect"
+        }
+      },
+      "so_h_6007": {
+        "name": "SoH"
+      },
+      "so_h_6119": {
+        "name": "SoH"
+      },
+      "so_h_6231": {
+        "name": "SoH"
+      },
+      "so_h_6343": {
+        "name": "SoH"
+      },
+      "so_h_6455": {
+        "name": "SoH"
+      },
+      "so_h_6730": {
+        "name": "SoH"
+      },
+      "st_138": {
+        "name": "System operating status",
+        "state": {
+          "1": "OFF",
+          "2": "SLEEPING",
+          "3": "STARTING",
+          "4": "MPPT",
+          "5": "THROTTLED",
+          "6": "SHUTTING_DOWN",
+          "7": "FAULT",
+          "8": "STANDBY",
+          "9": "ON_GRID_CHARGE",
+          "10": "ON_GRID_DISCHARGE",
+          "11": "OFF_GRID_CHARGE",
+          "12": "OFF_GRID_DISCHARGE",
+          "13": "BATTERY_CHARGING",
+          "14": "DEEP_SLEEP",
+          "15": "FORCED_FULL_CHARGE",
+          "16": "OFF_GRID_DEEP_SLEEP"
+        }
+      },
+      "standby_timeout_1140": {
+        "name": "Standby timeout"
+      },
+      "system_parallel_mode_7241": {
+        "name": "Device mode",
+        "state": {
+          "0": "Standalone",
+          "1": "Cluster (main)",
+          "2": "Cluster (sub)"
+        }
+      },
+      "system_parallel_type_7242": {
+        "name": "system  Parallel Type",
+        "state": {
+          "0": "Wired Parallel Operation",
+          "1": "Wireless Parallel Operation"
+        }
+      },
+      "system_shutdown_count_7586": {
+        "name": "System shutdown count"
+      },
+      "time_day_hour_1133": {
+        "name": "Time day-hour"
+      },
+      "time_min_sec_1134": {
+        "name": "Time min-sec"
+      },
+      "time_year_month_1132": {
+        "name": "Time year-month"
+      },
+      "total_soc_full_system_so_c_7599": {
+        "name": "Battery SOC"
+      },
+      "user_defined_period_10_act_7347": {
+        "name": "User-defined Period 10_ACT",
+        "state": {
+          "0": "DEFAULT",
+          "1": "CHARGE",
+          "2": "DISCHAGE",
+          "3": "STANDBY WITH PV CHARGE",
+          "4": "PV CHARGE  ONLY",
+          "5": "DISCHAGE BY ACT_W"
+        }
+      },
+      "user_defined_period_10_act_w_7348": {
+        "name": "User-defined Period 10_ACT_W"
+      },
+      "user_defined_period_10_end_soc_7349": {
+        "name": "User-defined Period 10_END_SOC"
+      },
+      "user_defined_period_10_end_time_7346": {
+        "name": "User-defined Period 10 End Time"
+      },
+      "user_defined_period_10_start_time_7345": {
+        "name": "User-defined Period 10 Start Time"
+      },
+      "user_defined_period_11_act_7352": {
+        "name": "User-defined Period 11_ACT",
+        "state": {
+          "0": "DEFAULT",
+          "1": "CHARGE",
+          "2": "DISCHAGE",
+          "3": "STANDBY WITH PV CHARGE",
+          "4": "PV CHARGE  ONLY",
+          "5": "DISCHAGE BY ACT_W"
+        }
+      },
+      "user_defined_period_11_act_w_7353": {
+        "name": "User-defined Period 11_ACT_W"
+      },
+      "user_defined_period_11_end_soc_7354": {
+        "name": "User-defined Period 11_END_SOC"
+      },
+      "user_defined_period_11_end_time_7351": {
+        "name": "User-defined Period 11 End Time"
+      },
+      "user_defined_period_11_start_time_7350": {
+        "name": "User-defined Period 11 Start Time"
+      },
+      "user_defined_period_12_act_7357": {
+        "name": "User-defined Period 12_ACT",
+        "state": {
+          "0": "DEFAULT",
+          "1": "CHARGE",
+          "2": "DISCHAGE",
+          "3": "STANDBY WITH PV CHARGE",
+          "4": "PV CHARGE  ONLY",
+          "5": "DISCHAGE BY ACT_W"
+        }
+      },
+      "user_defined_period_12_act_w_7358": {
+        "name": "User-defined Period 12_ACT_W"
+      },
+      "user_defined_period_12_end_soc_7359": {
+        "name": "User-defined Period 12_END_SOC"
+      },
+      "user_defined_period_12_end_time_7356": {
+        "name": "User-defined Period 12 End Time"
+      },
+      "user_defined_period_12_start_time_7355": {
+        "name": "User-defined Period 12 Start Time"
+      },
+      "user_defined_period_13_act_7362": {
+        "name": "User-defined Period 13_ACT",
+        "state": {
+          "0": "DEFAULT",
+          "1": "CHARGE",
+          "2": "DISCHAGE",
+          "3": "STANDBY WITH PV CHARGE",
+          "4": "PV CHARGE  ONLY",
+          "5": "DISCHAGE BY ACT_W"
+        }
+      },
+      "user_defined_period_13_act_w_7363": {
+        "name": "User-defined Period 13_ACT_W"
+      },
+      "user_defined_period_13_end_soc_7364": {
+        "name": "User-defined Period 13_END_SOC"
+      },
+      "user_defined_period_13_end_time_7361": {
+        "name": "User-defined Period 13 End Time"
+      },
+      "user_defined_period_13_start_time_7360": {
+        "name": "User-defined Period 13 Start Time"
+      },
+      "user_defined_period_14_act_7367": {
+        "name": "User-defined Period 14_ACT",
+        "state": {
+          "0": "DEFAULT",
+          "1": "CHARGE",
+          "2": "DISCHAGE",
+          "3": "STANDBY WITH PV CHARGE",
+          "4": "PV CHARGE  ONLY",
+          "5": "DISCHAGE BY ACT_W"
+        }
+      },
+      "user_defined_period_14_act_w_7368": {
+        "name": "User-defined Period 14_ACT_W"
+      },
+      "user_defined_period_14_end_soc_7369": {
+        "name": "User-defined Period 14_END_SOC"
+      },
+      "user_defined_period_14_end_time_7366": {
+        "name": "User-defined Period 14 End Time"
+      },
+      "user_defined_period_14_start_time_7365": {
+        "name": "User-defined Period 14 Start Time"
+      },
+      "user_defined_period_15_act_7372": {
+        "name": "User-defined Period 15_ACT",
+        "state": {
+          "0": "DEFAULT",
+          "1": "CHARGE",
+          "2": "DISCHAGE",
+          "3": "STANDBY WITH PV CHARGE",
+          "4": "PV CHARGE  ONLY",
+          "5": "DISCHAGE BY ACT_W"
+        }
+      },
+      "user_defined_period_15_act_w_7373": {
+        "name": "User-defined Period 15_ACT_W"
+      },
+      "user_defined_period_15_end_soc_7374": {
+        "name": "User-defined Period 15_END_SOC"
+      },
+      "user_defined_period_15_end_time_7371": {
+        "name": "User-defined Period 15 End Time"
+      },
+      "user_defined_period_15_start_time_7370": {
+        "name": "User-defined Period 15 Start Time"
+      },
+      "user_defined_period_16_act_7377": {
+        "name": "User-defined Period 16_ACT",
+        "state": {
+          "0": "DEFAULT",
+          "1": "CHARGE",
+          "2": "DISCHAGE",
+          "3": "STANDBY WITH PV CHARGE",
+          "4": "PV CHARGE  ONLY",
+          "5": "DISCHAGE BY ACT_W"
+        }
+      },
+      "user_defined_period_16_act_w_7378": {
+        "name": "User-defined Period 16_ACT_W"
+      },
+      "user_defined_period_16_end_soc_7379": {
+        "name": "User-defined Period 16_END_SOC"
+      },
+      "user_defined_period_16_end_time_7376": {
+        "name": "User-defined Period 16 End Time"
+      },
+      "user_defined_period_16_start_time_7375": {
+        "name": "User-defined Period 16 Start Time"
+      },
+      "user_defined_period_17_act_7382": {
+        "name": "User-defined Period 17_ACT",
+        "state": {
+          "0": "DEFAULT",
+          "1": "CHARGE",
+          "2": "DISCHAGE",
+          "3": "STANDBY WITH PV CHARGE",
+          "4": "PV CHARGE  ONLY",
+          "5": "DISCHAGE BY ACT_W"
+        }
+      },
+      "user_defined_period_17_act_w_7383": {
+        "name": "User-defined Period 17_ACT_W"
+      },
+      "user_defined_period_17_end_soc_7384": {
+        "name": "User-defined Period 17_END_SOC"
+      },
+      "user_defined_period_17_end_time_7381": {
+        "name": "User-defined Period 17 End Time"
+      },
+      "user_defined_period_17_start_time_7380": {
+        "name": "User-defined Period 17 Start Time"
+      },
+      "user_defined_period_18_act_7387": {
+        "name": "User-defined Period 18_ACT",
+        "state": {
+          "0": "DEFAULT",
+          "1": "CHARGE",
+          "2": "DISCHAGE",
+          "3": "STANDBY WITH PV CHARGE",
+          "4": "PV CHARGE  ONLY",
+          "5": "DISCHAGE BY ACT_W"
+        }
+      },
+      "user_defined_period_18_act_w_7388": {
+        "name": "User-defined Period 18_ACT_W"
+      },
+      "user_defined_period_18_end_soc_7389": {
+        "name": "User-defined Period 18_END_SOC"
+      },
+      "user_defined_period_18_end_time_7386": {
+        "name": "User-defined Period 18 End Time"
+      },
+      "user_defined_period_18_start_time_7385": {
+        "name": "User-defined Period 18 Start Time"
+      },
+      "user_defined_period_19_act_7392": {
+        "name": "User-defined Period 19_ACT",
+        "state": {
+          "0": "DEFAULT",
+          "1": "CHARGE",
+          "2": "DISCHAGE",
+          "3": "STANDBY WITH PV CHARGE",
+          "4": "PV CHARGE  ONLY",
+          "5": "DISCHAGE BY ACT_W"
+        }
+      },
+      "user_defined_period_19_act_w_7393": {
+        "name": "User-defined Period 19_ACT_W"
+      },
+      "user_defined_period_19_end_soc_7394": {
+        "name": "User-defined Period 19_END_SOC"
+      },
+      "user_defined_period_19_end_time_7391": {
+        "name": "User-defined Period 19 End Time"
+      },
+      "user_defined_period_19_start_time_7390": {
+        "name": "User-defined Period 19 Start Time"
+      },
+      "user_defined_period_1_act_7302": {
+        "name": "User-defined Period 1_ACT",
+        "state": {
+          "0": "DEFAULT",
+          "1": "CHARGE",
+          "2": "DISCHAGE",
+          "3": "STANDBY WITH PV CHARGE",
+          "4": "PV CHARGE  ONLY",
+          "5": "DISCHAGE BY ACT_W"
+        }
+      },
+      "user_defined_period_1_act_w_7303": {
+        "name": "User-defined Period 1_ACT_W"
+      },
+      "user_defined_period_1_end_soc_7304": {
+        "name": "User-defined Period 1_END_SOC"
+      },
+      "user_defined_period_1_end_time_7301": {
+        "name": "User-defined Period 1 End Time"
+      },
+      "user_defined_period_1_start_time_7300": {
+        "name": "User-defined Period 1 Start Time"
+      },
+      "user_defined_period_20_act_7397": {
+        "name": "User-defined Period 20_ACT",
+        "state": {
+          "0": "DEFAULT",
+          "1": "CHARGE",
+          "2": "DISCHAGE",
+          "3": "STANDBY WITH PV CHARGE",
+          "4": "PV CHARGE  ONLY",
+          "5": "DISCHAGE BY ACT_W"
+        }
+      },
+      "user_defined_period_20_act_w_7398": {
+        "name": "User-defined Period 20_ACT_W"
+      },
+      "user_defined_period_20_end_soc_7399": {
+        "name": "User-defined Period 20_END_SOC"
+      },
+      "user_defined_period_20_end_time_7396": {
+        "name": "User-defined Period 20 End Time"
+      },
+      "user_defined_period_20_start_time_7395": {
+        "name": "User-defined Period 20 Start Time"
+      },
+      "user_defined_period_21_act_7402": {
+        "name": "User-defined Period 21_ACT",
+        "state": {
+          "0": "DEFAULT",
+          "1": "CHARGE",
+          "2": "DISCHAGE",
+          "3": "STANDBY WITH PV CHARGE",
+          "4": "PV CHARGE  ONLY",
+          "5": "DISCHAGE BY ACT_W"
+        }
+      },
+      "user_defined_period_21_act_w_7403": {
+        "name": "User-defined Period 21_ACT_W"
+      },
+      "user_defined_period_21_end_soc_7404": {
+        "name": "User-defined Period 21_END_SOC"
+      },
+      "user_defined_period_21_end_time_7401": {
+        "name": "User-defined Period 21 End Time"
+      },
+      "user_defined_period_21_start_time_7400": {
+        "name": "User-defined Period 21 Start Time"
+      },
+      "user_defined_period_22_act_7407": {
+        "name": "User-defined Period 22_ACT",
+        "state": {
+          "0": "DEFAULT",
+          "1": "CHARGE",
+          "2": "DISCHAGE",
+          "3": "STANDBY WITH PV CHARGE",
+          "4": "PV CHARGE  ONLY",
+          "5": "DISCHAGE BY ACT_W"
+        }
+      },
+      "user_defined_period_22_act_w_7408": {
+        "name": "User-defined Period 22_ACT_W"
+      },
+      "user_defined_period_22_end_soc_7409": {
+        "name": "User-defined Period 22_END_SOC"
+      },
+      "user_defined_period_22_end_time_7406": {
+        "name": "User-defined Period 22 End Time"
+      },
+      "user_defined_period_22_start_time_7405": {
+        "name": "User-defined Period 22 Start Time"
+      },
+      "user_defined_period_23_act_7412": {
+        "name": "User-defined Period 23_ACT",
+        "state": {
+          "0": "DEFAULT",
+          "1": "CHARGE",
+          "2": "DISCHAGE",
+          "3": "STANDBY WITH PV CHARGE",
+          "4": "PV CHARGE  ONLY",
+          "5": "DISCHAGE BY ACT_W"
+        }
+      },
+      "user_defined_period_23_act_w_7413": {
+        "name": "User-defined Period 23_ACT_W"
+      },
+      "user_defined_period_23_end_soc_7414": {
+        "name": "User-defined Period 23_END_SOC"
+      },
+      "user_defined_period_23_end_time_7411": {
+        "name": "User-defined Period 23 End Time"
+      },
+      "user_defined_period_23_start_time_7410": {
+        "name": "User-defined Period 23 Start Time"
+      },
+      "user_defined_period_24_act_7417": {
+        "name": "User-defined Period 24_ACT",
+        "state": {
+          "0": "DEFAULT",
+          "1": "CHARGE",
+          "2": "DISCHAGE",
+          "3": "STANDBY WITH PV CHARGE",
+          "4": "PV CHARGE  ONLY",
+          "5": "DISCHAGE BY ACT_W"
+        }
+      },
+      "user_defined_period_24_act_w_7418": {
+        "name": "User-defined Period 24_ACT_W"
+      },
+      "user_defined_period_24_end_soc_7419": {
+        "name": "User-defined Period 24_END_SOC"
+      },
+      "user_defined_period_24_end_time_7416": {
+        "name": "User-defined Period 24 end time"
+      },
+      "user_defined_period_24_start_time_7415": {
+        "name": "User-defined Period 24 start time"
+      },
+      "user_defined_period_2_act_7307": {
+        "name": "User-defined Period 2_ACT",
+        "state": {
+          "0": "DEFAULT",
+          "1": "CHARGE",
+          "2": "DISCHAGE",
+          "3": "STANDBY WITH PV CHARGE",
+          "4": "PV CHARGE  ONLY",
+          "5": "DISCHAGE BY ACT_W"
+        }
+      },
+      "user_defined_period_2_act_w_7308": {
+        "name": "User-defined Period 2_ACT_W"
+      },
+      "user_defined_period_2_end_soc_7309": {
+        "name": "User-defined Period 2_END_SOC"
+      },
+      "user_defined_period_2_end_time_7306": {
+        "name": "User-defined Period 2 End Time"
+      },
+      "user_defined_period_2_start_time_7305": {
+        "name": "User-defined Period 2 Start Time"
+      },
+      "user_defined_period_3_act_7312": {
+        "name": "User-defined Period 3_ACT",
+        "state": {
+          "0": "DEFAULT",
+          "1": "CHARGE",
+          "2": "DISCHAGE",
+          "3": "STANDBY WITH PV CHARGE",
+          "4": "PV CHARGE  ONLY",
+          "5": "DISCHAGE BY ACT_W"
+        }
+      },
+      "user_defined_period_3_act_w_7313": {
+        "name": "User-defined Period 3_ACT_W"
+      },
+      "user_defined_period_3_end_soc_7314": {
+        "name": "User-defined Period 3_END_SOC"
+      },
+      "user_defined_period_3_end_time_7311": {
+        "name": "User-defined Period 3 End Time"
+      },
+      "user_defined_period_3_start_time_7310": {
+        "name": "User-defined Period 3 Start Time"
+      },
+      "user_defined_period_4_act_7317": {
+        "name": "User-defined Period 4_ACT",
+        "state": {
+          "0": "DEFAULT",
+          "1": "CHARGE",
+          "2": "DISCHAGE",
+          "3": "STANDBY WITH PV CHARGE",
+          "4": "PV CHARGE  ONLY",
+          "5": "DISCHAGE BY ACT_W"
+        }
+      },
+      "user_defined_period_4_act_w_7318": {
+        "name": "User-defined Period 4_ACT_W"
+      },
+      "user_defined_period_4_end_soc_7319": {
+        "name": "User-defined Period 4_END_SOC"
+      },
+      "user_defined_period_4_end_time_7316": {
+        "name": "User-defined Period 4 End Time"
+      },
+      "user_defined_period_4_start_time_7315": {
+        "name": "User-defined Period 4 Start Time"
+      },
+      "user_defined_period_5_act_7322": {
+        "name": "User-defined Period 5_ACT",
+        "state": {
+          "0": "DEFAULT",
+          "1": "CHARGE",
+          "2": "DISCHAGE",
+          "3": "STANDBY WITH PV CHARGE",
+          "4": "PV CHARGE  ONLY",
+          "5": "DISCHAGE BY ACT_W"
+        }
+      },
+      "user_defined_period_5_act_w_7323": {
+        "name": "User-defined Period 5_ACT_W"
+      },
+      "user_defined_period_5_end_soc_7324": {
+        "name": "User-defined Period 5_END_SOC"
+      },
+      "user_defined_period_5_end_time_7321": {
+        "name": "User-defined Period 5 End Time"
+      },
+      "user_defined_period_5_start_time_7320": {
+        "name": "User-defined Period 5 Start Time"
+      },
+      "user_defined_period_6_act_7327": {
+        "name": "User-defined Period 6_ACT",
+        "state": {
+          "0": "DEFAULT",
+          "1": "CHARGE",
+          "2": "DISCHAGE",
+          "3": "STANDBY WITH PV CHARGE",
+          "4": "PV CHARGE  ONLY",
+          "5": "DISCHAGE BY ACT_W"
+        }
+      },
+      "user_defined_period_6_act_w_7328": {
+        "name": "User-defined Period 6_ACT_W"
+      },
+      "user_defined_period_6_end_soc_7329": {
+        "name": "User-defined Period 6_END_SOC"
+      },
+      "user_defined_period_6_end_time_7326": {
+        "name": "User-defined Period 6 End Time"
+      },
+      "user_defined_period_6_start_time_7325": {
+        "name": "User-defined Period 6 Start Time"
+      },
+      "user_defined_period_7_act_7332": {
+        "name": "User-defined Period 7_ACT",
+        "state": {
+          "0": "DEFAULT",
+          "1": "CHARGE",
+          "2": "DISCHAGE",
+          "3": "STANDBY WITH PV CHARGE",
+          "4": "PV CHARGE  ONLY",
+          "5": "DISCHAGE BY ACT_W"
+        }
+      },
+      "user_defined_period_7_act_w_7333": {
+        "name": "User-defined Period 7_ACT_W"
+      },
+      "user_defined_period_7_end_soc_7334": {
+        "name": "User-defined Period 7_END_SOC"
+      },
+      "user_defined_period_7_end_time_7331": {
+        "name": "User-defined Period 7 End Time"
+      },
+      "user_defined_period_7_start_time_7330": {
+        "name": "User-defined Period 7 Start Time"
+      },
+      "user_defined_period_8_act_7337": {
+        "name": "User-defined Period 8_ACT",
+        "state": {
+          "0": "DEFAULT",
+          "1": "CHARGE",
+          "2": "DISCHAGE",
+          "3": "STANDBY WITH PV CHARGE",
+          "4": "PV CHARGE  ONLY",
+          "5": "DISCHAGE BY ACT_W"
+        }
+      },
+      "user_defined_period_8_act_w_7338": {
+        "name": "User-defined Period 8_ACT_W"
+      },
+      "user_defined_period_8_end_soc_7339": {
+        "name": "User-defined Period 8_END_SOC"
+      },
+      "user_defined_period_8_end_time_7336": {
+        "name": "User-defined Period 8 End Time"
+      },
+      "user_defined_period_8_start_time_7335": {
+        "name": "User-defined Period 8 Start Time"
+      },
+      "user_defined_period_9_act_7342": {
+        "name": "User-defined Period 9_ACT",
+        "state": {
+          "0": "DEFAULT",
+          "1": "CHARGE",
+          "2": "DISCHAGE",
+          "3": "STANDBY WITH PV CHARGE",
+          "4": "PV CHARGE  ONLY",
+          "5": "DISCHAGE BY ACT_W"
+        }
+      },
+      "user_defined_period_9_act_w_7343": {
+        "name": "User-defined Period 9_ACT_W"
+      },
+      "user_defined_period_9_end_soc_7344": {
+        "name": "User-defined Period 9_END_SOC"
+      },
+      "user_defined_period_9_end_time_7341": {
+        "name": "User-defined Period 9 End Time"
+      },
+      "user_defined_period_9_start_time_7340": {
+        "name": "User-defined Period 9 Start Time"
+      },
+      "v_6010": {
+        "name": "Main voltage"
+      },
+      "v_6122": {
+        "name": "Battery pack 1 voltage"
+      },
+      "v_6234": {
+        "name": "Battery pack 2 voltage"
+      },
+      "v_6346": {
+        "name": "Battery pack 3 voltage"
+      },
+      "v_6458": {
+        "name": "Battery pack 4 voltage"
+      },
+      "v_6733": {
+        "name": "Battery pack 5 voltage"
+      },
+      "va_118": {
+        "name": "Inverter AC apparent output power"
+      },
+      "var_120": {
+        "name": "AC reactive power"
+      },
+      "wh_124": {
+        "name": "Daily production"
+      }
+    },
+    "switch": {
+      "bypass_enable_7266": {
+        "name": "Bypass socket"
+      },
+      "counter_current_charge_7272": {
+        "name": "CounterCurrentCharge"
+      },
+      "grid_charge_enable_1143": {
+        "name": "Allow grid charging"
+      },
+      "key_load_enable_7267": {
+        "name": "key load enable"
+      }
+    }
+  },
+  "exceptions": {
+    "write_failed": {
+      "message": "The setting could not be applied or confirmed. Check the current device state before retrying."
+    }
+  }
+}

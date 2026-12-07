@@ -643,6 +643,10 @@ ZEROCONF = {
             "name": "igen_fw*",
         },
         {
+            "domain": "indevolt_modbus",
+            "name": "igen_fw*",
+        },
+        {
             "domain": "lektrico",
             "name": "lektrico*",
         },

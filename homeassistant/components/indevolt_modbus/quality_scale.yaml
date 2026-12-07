@@ -1,0 +1,35 @@
+rules:
+  action-setup:
+    status: exempt
+    comment: No custom actions; controls use platform actions.
+  appropriate-polling:
+    status: done
+    comment: Enabled fields use 10/60/300/3600 second tiers with two-second pacing.
+  brands:
+    status: todo
+    comment: Domain and brand reuse need maintainer agreement before submission.
+  common-modules: done
+  config-flow: done
+  config-flow-test-coverage: done
+  dependency-transparency: done
+  docs-actions:
+    status: exempt
+    comment: No custom actions.
+  docs-conditions:
+    status: exempt
+    comment: No custom conditions.
+  docs-high-level-description: done
+  docs-installation-instructions: done
+  docs-removal-instructions: done
+  docs-triggers:
+    status: exempt
+    comment: No custom triggers.
+  entity-event-setup: done
+  entity-unique-id: done
+  has-entity-name: done
+  runtime-data: done
+  test-before-configure: done
+  test-before-setup: done
+  unique-config-entry:
+    status: done
+    comment: Duplicate endpoints are rejected; hardware identity is undocumented.

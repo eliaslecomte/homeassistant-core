@@ -1,0 +1,20 @@
+{
+  "domain": "indevolt_modbus",
+  "name": "Indevolt Modbus",
+  "categories": ["energy.solar_batteries"],
+  "codeowners": ["@eliaslecomte"],
+  "config_flow": true,
+  "connectivity": ["modbus"],
+  "dependencies": ["modbus"],
+  "documentation": "https://www.home-assistant.io/integrations/indevolt_modbus",
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "loggers": ["indevolt_modbus", "modbus_connection", "tmodbus"],
+  "requirements": ["indevolt-modbus==0.1.0"],
+  "zeroconf": [
+    {
+      "name": "igen_fw*",
+      "type": "_http._tcp.local."
+    }
+  ]
+}

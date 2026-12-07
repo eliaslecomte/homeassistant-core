@@ -6925,6 +6925,18 @@
       "config_flow": true,
       "iot_class": "local_polling"
     },
+    "indevolt_modbus": {
+      "name": "Indevolt Modbus",
+      "integration_type": "device",
+      "categories": [
+        "energy.solar_batteries"
+      ],
+      "connectivity": [
+        "modbus"
+      ],
+      "config_flow": true,
+      "iot_class": "local_polling"
+    },
     "indi_allsky": {
       "name": "INDI Allsky",
       "integration_type": "service",
